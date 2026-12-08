@@ -523,7 +523,7 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
     </div>
     <div class="vid-grid" id="vidGrid"></div>
   </div>
-  <div class="svc-cta">
+ <div class="svc-cta">
     <a href="#case-study" class="btn solid">▶ See a full case study <span class="arr">→</span></a>
     <span class="hand">want to see how a project comes together?</span>
   </div>
@@ -531,7 +531,7 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
 
 <!-- ================= CASE STUDY ================= -->
 <section class="block" id="case-study" aria-labelledby="cs-title">
-  <div class="sec-head">
+ <div class="sec-head">
     <div>
       <p class="sec-note">how it came together</p>
       <h2 class="sec-title" id="cs-title">Case <mark>study</mark></h2>
@@ -539,7 +539,7 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
     <a href="#work" class="btn ghost"><span class="arr" style="transform:none">←</span> Back to work</a>
   </div>
   <div class="cs-top">
-    <div class="card cs-media"><div class="ph" style="--c:var(--sky)">Main project image / video</div></div>
+    <!-- <div class="card cs-media"><div class="ph" style="--c:var(--sky)">Main project image / video</div></div> 
     <div class="card cs-info">
       <span class="label">Featured project</span>
       <h3>Project title</h3>
@@ -550,12 +550,24 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
         <div><span class="label">Year</span><b>[Year]</b></div>
         <div><span class="label">Tools</span><b>[AI tools used]</b></div>
       </div>
-    </div>
+    </div> -->
   </div>
   <div class="cs-steps">
-    <div class="card"><span class="num">01</span><h4>The challenge</h4><p>[Edit: what problem or goal did the brand have?]</p></div>
-    <div class="card"><span class="num">02</span><h4>The approach</h4><p>[Edit: your concept, process and the creative decisions you made.]</p></div>
-    <div class="card"><span class="num">03</span><h4>The outcome</h4><p>[Edit: what you delivered and the results.]</p></div>
+    <div class="card">
+      <span class="num">01</span>
+      <h4>The challenge</h4>
+      <p>Brands need compelling visuals that capture attention, communicate value and stand out in a crowded digital space.</p>
+    </div>
+    <div class="card">
+      <span class="num">02</span>
+      <h4>The approach</h4>
+      <p>We combine creative direction, AI powered production and visual storytelling to transform ideas into striking images and videos.</p>
+    </div>
+    <div class="card">
+      <span class="num">03</span>
+      <h4>The outcome</h4>
+      <p>Distinctive, high quality visual content that brings brand stories to life, creates impact and leaves a lasting impression.</p>
+    </div>
   </div>
 </section>
 
@@ -676,7 +688,6 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
         {src:'videos/ugc-ads/ugc-ads-1.mp4', title:'UGC Ad 1', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726376/ugc-ads-poster-1.png'},
         {src:'videos/ugc-ads/ugc-ads-2.mp4', title:'UGC Ad 2', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726337/ugc-ads-poster-2.jpg'},
         {src:'videos/ugc-ads/ugc-ads-3.mp4', title:'UGC Ad 3', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726344/ugc-ads-poster-3.jpg'},
-        {src:'videos/ugc-ads/ugc-ads-4.mp4', title:'UGC Ad 4', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726342/ugc-ads-poster-4.png'},
       ]
     },
     {name:'AI Brand Campaign', 
@@ -699,7 +710,9 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
     {name:'DTC Ads', 
       ratio:'landscape', 
       desc:'Direct-to-consumer ads designed to showcase products and encourage action.', 
-      videos:make('dtc-ads',1)}
+      videos:[
+        {src:'videos/dtc-ads/dtc-ads-1.mp4', title:'DTC Ad 1', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726342/ugc-ads-poster-4.png'},
+       ]}
   ];
   var tabsEl=document.getElementById('workTabs'), gridEl=document.getElementById('vidGrid');
   var panelEl=document.getElementById('workPanel');

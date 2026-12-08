@@ -664,41 +664,42 @@ body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
       ratio:'landscape', 
       desc:'AI-powered commercials crafted to bring products and brand stories to life.', 
       videos:[
-        {src:'videos/ai-commercials/commercial-1.mp4', title:'Commercial 1', poster:'videos-poster/ai-commercials-poster/commercial1-poster.jpeg'},
-        {src:'videos/ai-commercials/commercial-2.mp4', title:'Commercial 2', poster:'videos-poster/ai-commercials-poster/commercial2-poster.jpeg'},
-        {src:'videos/ai-commercials/commercial-3.mp4', title:'Commercial 3', poster:'videos-poster/ai-commercials-poster/commercial3-poster.jpeg'},
+        {src:'videos/ai-commercials/commercial-1.mp4', title:'Commercial 1', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726173/commercial1-poster.png'},
+        {src:'videos/ai-commercials/commercial-2.mp4', title:'Commercial 2', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/f_auto,q_auto/commercial2-poster'},
+        {src:'videos/ai-commercials/commercial-3.mp4', title:'Commercial 3', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726172/commercial3-poster.png'},
       ]
   },
     {name:'AI UGC Ads', 
       ratio:'landscape', 
       desc:'Creator-style AI ads made to stop the scroll and drive action.', 
       videos:[
-        {src:'videos/ugc-ads/ugc-ads-1.mp4', title:'UGC Ad 1', poster:'videos-poster/ugc-ads-poster/ugc-ads-poster-1.png'},
-        {src:'videos/ugc-ads/ugc-ads-2.mp4', title:'UGC Ad 2', poster:'videos-poster/ugc-ads-poster/ugc-ads-poster-2.jpeg'},
-        {src:'videos/ugc-ads/ugc-ads-3.mp4', title:'UGC Ad 3', poster:'videos-poster/ugc-ads-poster/ugc-ads-poster-3.jpeg'},
-        {src:'videos/ugc-ads/ugc-ads-4.mp4', title:'UGC Ad 4', poster:'videos-poster/ugc-ads-poster/ugc-ads-poster-4.jpeg'}
-      ]},
+        {src:'videos/ugc-ads/ugc-ads-1.mp4', title:'UGC Ad 1', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726376/ugc-ads-poster-1.png'},
+        {src:'videos/ugc-ads/ugc-ads-2.mp4', title:'UGC Ad 2', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726337/ugc-ads-poster-2.jpg'},
+        {src:'videos/ugc-ads/ugc-ads-3.mp4', title:'UGC Ad 3', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726344/ugc-ads-poster-3.jpg'},
+        {src:'videos/ugc-ads/ugc-ads-4.mp4', title:'UGC Ad 4', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726342/ugc-ads-poster-4.png'},
+      ]
+    },
     {name:'AI Brand Campaign', 
       ratio:'landscape', 
       desc:'Campaign concepts, visuals and rollout from first idea to launch.', 
-      videos:make('ai-brand-campaign',5)},
+      videos:make('ai-brand-campaign',1)},
     
     {name:'AI Short Films', 
       ratio:'landscape', 
       desc:'Short films and motion pieces brought to life with AI tools.', 
       videos:[
-        {src:'videos/shortfilms/shortfilm-1.mp4', title:'Short Film 1', poster:'videos-poster/shortfilms-poster/shortfilm-1poster.jpeg'},
+        {src:'videos/shortfilms/shortfilm-1.mp4', title:'Short Film 1', poster:'https://res.cloudinary.com/qesmlvyn/image/upload/v1796726970/shortfilm-1poster.png'},
       ]},
     
     {name:'3D Animations',
       ratio:'landscape', 
       desc:'Dynamic 3D animations for product stories, campaigns and digital experiences.', 
-      videos:make('3d-animations',5)},
+      videos:make('3d-animations',1)},
     
     {name:'DTC Ads', 
       ratio:'landscape', 
       desc:'Direct-to-consumer ads designed to showcase products and encourage action.', 
-      videos:make('dtc-ads',5)}
+      videos:make('dtc-ads',1)}
   ];
   var tabsEl=document.getElementById('workTabs'), gridEl=document.getElementById('vidGrid');
   var panelEl=document.getElementById('workPanel');
